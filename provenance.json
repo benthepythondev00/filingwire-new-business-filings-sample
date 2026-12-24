@@ -1,0 +1,234 @@
+{
+  "dataset": "FilingWire US New-Business Filings & Sales-Tax Permits Sample",
+  "generated_at": "2026-12-24T14:38:05+00:00",
+  "source_api": "https://filings.listingrail.com/api/sample.csv",
+  "source_health": {
+    "ok": true,
+    "service": "FilingWire",
+    "version": "1.0.0",
+    "states_configured": 18,
+    "states_with_data": 17,
+    "total_filings": 19127,
+    "last_7d": 4480,
+    "latest_sync_at": "2026-12-24T11:01:13Z"
+  },
+  "queries": [
+    {
+      "state": "TX",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "NY",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "CO",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "CT",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "OR",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "PA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "FL",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "DE",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "CA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "WA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "IL",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "LA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "MO",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "VA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "NJ",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "MA",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "OH",
+      "filing_kind": "any",
+      "rows": 25
+    },
+    {
+      "state": "TX",
+      "filing_kind": "sales_tax_permit",
+      "rows": 25
+    },
+    {
+      "state": "PA",
+      "filing_kind": "sales_tax_permit",
+      "rows": 25
+    }
+  ],
+  "raw_rows_fetched": 475,
+  "row_count": 323,
+  "excluded_rows": 152,
+  "exclusion_reason": "Rows with entity_type Sole Proprietorship or Other were excluded because those registries mix in individual licensees, and entity names without a business indicator were dropped to keep personal names out of the public sample. Cincinnati license-fee ledger rows (LICENSE INTEREST/FEE) were dropped. Retained rows are LLC, Corporation, Nonprofit or LP records.",
+  "columns": [
+    "state",
+    "filing_kind",
+    "entity_name",
+    "dba_name",
+    "entity_type",
+    "status",
+    "filing_date",
+    "first_sales_date",
+    "naics_code",
+    "naics_description",
+    "city",
+    "county",
+    "source_agency",
+    "source_dataset"
+  ],
+  "omitted_from_sample": {
+    "entity_id": "Official registry entity ID omitted from the public sample under Datarade's no-IDs sample rule.",
+    "street_address": "Street address omitted from the public sample under Datarade's no-addresses sample rule.",
+    "postal_code": "Postal code omitted with street_address from the public Datarade sample.",
+    "registered_agent": "Registered agent can be an individual name; omitted from the public sample."
+  },
+  "field_coverage": {
+    "dba_name": "67 of 323 rows (20.7%)",
+    "filing_date": "228 of 323 rows (70.6%)",
+    "first_sales_date": "10 of 323 rows (3.1%)",
+    "naics_code": "29 of 323 rows (9.0%)",
+    "naics_description": "119 of 323 rows (36.8%)",
+    "city": "323 of 323 rows (100.0%)",
+    "county": "111 of 323 rows (34.4%)",
+    "source_dataset": "323 of 323 rows (100.0%)"
+  },
+  "unique_states": 16,
+  "unique_agencies": 18,
+  "unique_source_datasets": 18,
+  "state_counts": {
+    "CA": 12,
+    "CO": 25,
+    "CT": 22,
+    "DE": 20,
+    "FL": 25,
+    "IL": 21,
+    "LA": 7,
+    "MA": 17,
+    "MO": 23,
+    "NJ": 25,
+    "NY": 25,
+    "OR": 21,
+    "PA": 25,
+    "TX": 28,
+    "VA": 9,
+    "WA": 18
+  },
+  "filing_kind_counts": {
+    "business_license": 135,
+    "sales_tax_permit": 10,
+    "sos_entity": 178
+  },
+  "entity_type_counts": {
+    "Corporation": 110,
+    "LLC": 209,
+    "LP": 1,
+    "Nonprofit": 3
+  },
+  "top_agencies": [
+    [
+      "Colorado Secretary of State",
+      25
+    ],
+    [
+      "New York Department of State",
+      25
+    ],
+    [
+      "Florida Division of Corporations (Sunbiz)",
+      25
+    ],
+    [
+      "Pennsylvania Department of State",
+      25
+    ],
+    [
+      "New Jersey Department of the Treasury (NJSAVI)",
+      25
+    ],
+    [
+      "City of Kansas City Finance Department",
+      23
+    ],
+    [
+      "Connecticut Secretary of the State",
+      22
+    ],
+    [
+      "City of Chicago Department of Business Affairs",
+      21
+    ],
+    [
+      "Oregon Secretary of State",
+      21
+    ],
+    [
+      "Delaware Division of Revenue",
+      20
+    ]
+  ],
+  "personal_data": false,
+  "sample_policy_note": "Registered business-entity rows only. The public sample omits entity_id, street_address, postal_code and registered_agent and contains no personal email addresses, phone numbers, SSNs or consumer credit data. The paid feed includes the four omitted attributes.",
+  "files": {
+    "filingwire-us-new-business-filings-sales-tax-permits-sample.csv": {
+      "bytes": 74549,
+      "sha256": "6329d8f74deeb013903e393113e74746b95293bfbc77b8bf94202297f91a420b"
+    },
+    "filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl": {
+      "bytes": 155122,
+      "sha256": "fac5b9a2e81919f00bfb82f7c9102f1cdb6544c8b1af0f5be6343155edec82d3"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://filings.listingrail.com/schemas/datarade-us-new-business-filings-sample-v1.json",
+  "title": "FilingWire US New-Business Filings & Sales-Tax Permits Datarade Sample",
+  "description": "One row from the public 323-row FilingWire Datarade sample. Registered business entities only; direct identifiers, street addresses and registered agents are omitted from the public sample under Datarade's no-personal-data sample rule.",
+  "type": "object",
+  "required": [
+    "state",
+    "filing_kind",
+    "entity_name",
+    "dba_name",
+    "entity_type",
+    "status",
+    "filing_date",
+    "first_sales_date",
+    "naics_code",
+    "naics_description",
+    "city",
+    "county",
+    "source_agency",
+    "source_dataset"
+  ],
+  "properties": {
+    "state": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "Two-letter US state code of the filing registry."
+    },
+    "filing_kind": {
+      "type": "string",
+      "enum": ["sos_entity", "business_license", "sales_tax_permit"],
+      "description": "Registry record type: Secretary of State entity, state or municipal business license, or sales-tax permit."
+    },
+    "entity_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Legal business entity name as published by the official registry."
+    },
+    "dba_name": {
+      "type": ["string", "null"],
+      "description": "Trade or doing-business-as name when the source publishes one; null otherwise."
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": ["LLC", "Corporation", "Nonprofit", "LP"],
+      "description": "Business entity type. The public sample keeps registered entity types only; the paid feed also carries Sole Proprietorship and Other rows."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Active", "Inactive", "Unknown"],
+      "description": "Registration or license status as published by the source registry."
+    },
+    "filing_date": {
+      "type": ["string", "null"],
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Registry filing or registration date (YYYY-MM-DD); null when the source does not publish one."
+    },
+    "first_sales_date": {
+      "type": ["string", "null"],
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "First sales or license date where the source publishes it (present on Texas sales-tax permit rows); null otherwise."
+    },
+    "naics_code": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{2,6}$",
+      "description": "Two-to-six digit NAICS or source commodity code where published; null otherwise."
+    },
+    "naics_description": {
+      "type": ["string", "null"],
+      "description": "Industry or commodity description exactly as published by the source; null when absent. Some New Jersey values are commodity-code descriptions rather than 6-digit NAICS titles."
+    },
+    "city": {
+      "type": ["string", "null"],
+      "description": "City of the registered business location as published by the source."
+    },
+    "county": {
+      "type": ["string", "null"],
+      "description": "County name or source county code where published; null otherwise."
+    },
+    "source_agency": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Official state or municipal agency that publishes the source registry."
+    },
+    "source_dataset": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Official government open-data dataset URL for the row."
+    }
+  },
+  "additionalProperties": false
+}

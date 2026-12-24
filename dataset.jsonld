@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "FilingWire US New-Business Filings & Sales-Tax Permits Sample (323 Registered Business Entities)",
+  "description": "Real 323-row snapshot of US new-business filings, business licenses and NAICS-tagged sales-tax permits from 17 active official state and municipal open-data registries, normalized by FilingWire. Public sample keeps registered business entities only and omits street addresses, entity IDs, postal codes and registered agent names.",
+  "url": "https://github.com/benthepythondev00/filingwire-new-business-filings-sample",
+  "sameAs": "https://filings.listingrail.com/",
+  "dateModified": "2026-12-24",
+  "datePublished": "2026-12-24",
+  "creator": {
+    "@type": "Organization",
+    "name": "FilingWire",
+    "url": "https://filings.listingrail.com/",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Listingrail",
+      "url": "https://listingrail.com/"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FilingWire",
+    "url": "https://filings.listingrail.com/"
+  },
+  "license": "https://filings.listingrail.com/terms",
+  "isAccessibleForFree": true,
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States of America"
+  },
+  "temporalCoverage": "2026-12-24",
+  "keywords": [
+    "US new business filings",
+    "LLC registrations",
+    "business licenses",
+    "sales tax permits",
+    "Secretary of State data",
+    "NAICS business leads",
+    "company data",
+    "public records"
+  ],
+  "measurementTechnique": "Daily synchronization of official state and municipal open-data business registries through the FilingWire API, normalization of entity, filing, NAICS, location and source fields, and removal of personal contact fields and future-dated filing dates.",
+  "variableMeasured": [
+    "state",
+    "filing_kind",
+    "entity_name",
+    "dba_name",
+    "entity_type",
+    "status",
+    "filing_date",
+    "first_sales_date",
+    "naics_code",
+    "naics_description",
+    "city",
+    "county",
+    "source_agency",
+    "source_dataset"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "FilingWire US New-Business Filings & Sales-Tax Permits Sample CSV (323 rows)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.csv",
+      "contentSize": "74549"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "FilingWire US New-Business Filings & Sales-Tax Permits Sample JSONL (323 rows)",
+      "encodingFormat": "application/x-ndjson",
+      "contentUrl": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
+      "contentSize": "155122"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "FilingWire free 25-row live CSV sample",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://filings.listingrail.com/api/sample.csv?state=TX"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "FilingWire paid REST API",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://filings.listingrail.com/api/v1/filings"
+    }
+  ],
+  "citation": "FilingWire US New-Business Filings & Sales-Tax Permits Sample, 2026-12-24, https://filings.listingrail.com/",
+  "isBasedOn": [
+    "https://data.texas.gov/dataset/Active-Franchise-Tax-Permit-Holders/9cir-efmm",
+    "https://data.texas.gov/dataset/Active-Sales-Tax-Permit-Holders/jrea-zgmq",
+    "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
+    "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h",
+    "https://data.ct.gov/Business/Business-Master/n7gp-d28j",
+    "https://data.oregon.gov/Business/Active-Businesses/tckn-sxa6",
+    "https://data.pa.gov/dataset/Registered-Businesses-in-PA-Current-by-County/xvd7-5r2c",
+    "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
+    "https://data.delaware.gov/Economy-and-Workforce/Delaware-Business-Licenses/5zy2-grhr",
+    "https://data.lacity.org/Administration-Finance/Listing-of-Active-Businesses/6rrh-rzua",
+    "https://data.sfgov.org/Economy-and-Community/Registered-Business-Locations-San-Francisco/g8m3-pdis",
+    "https://cos-data.seattle.gov/dataset/Active-Business-License-Tax-Certificate/wnbq-64tb",
+    "https://data.cityofchicago.org/Community-Economic-Development/Business-Licenses/r5kz-chrr",
+    "https://data.nola.gov/Economy-and-Workforce/Occupational-Business-Licenses/hjcd-grvu",
+    "https://data.kcmo.org/Finance/Business-License-Holders/pnm4-68wg",
+    "https://data.norfolk.gov/Business/Business-Licenses/dpi6-sct5",
+    "https://data.nj.gov/dataset/NJSAVI/tfhb-8beb",
+    "https://data.cambridgema.gov/dataset/Non-Profit-Corporations/qyv9-s3hq"
+  ]
+}

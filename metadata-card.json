@@ -1,0 +1,175 @@
+{
+  "metadata_card_version": "1.0",
+  "generated_at": "2026-12-24T14:38:05+00:00",
+  "destination": "Datarade (https://datarade.ai/)",
+  "provider": {
+    "brand": "FilingWire",
+    "company_brand": "Listingrail",
+    "product": "FilingWire Daily US New-Business Filings & Sales-Tax Permit Lead Feed",
+    "website": "https://filings.listingrail.com",
+    "company_website": "https://listingrail.com",
+    "documentation_url": "https://filings.listingrail.com/docs",
+    "terms_of_use_url": "https://filings.listingrail.com/terms",
+    "privacy_policy_url": "https://filings.listingrail.com/privacy",
+    "company_terms_url": "https://listingrail.com/terms/",
+    "company_privacy_policy_url": "https://listingrail.com/privacy/",
+    "public_operator_terms": "Listingrail terms name Ben Jonas Goedeke, Architect Venedikt Popov 4, 9006 Varna, Bulgaria as operator of Listingrail. Public contact: hello@listingrail.com.",
+    "datarade_provider_application": "Not submitted. Datarade requires a legally registered company with a company-domain business email and a VAT or tax ID before provider approval; the job brief bars signup, so Ben must complete the free Commission-only provider application at https://providers.datarade.ai/apply."
+  },
+  "listing": {
+    "listing_type": ["Data feed", "API", "Flat file"],
+    "title": "Company Data | US New-Business Filings & Sales-Tax Permits | 17 States | Daily CSV from $99/mo",
+    "short_description": "Daily US new-business filings and NAICS-tagged sales-tax permits from 17 official state and city registries. 323-row sample; CSV, webhooks and API from $99/mo.",
+    "in_depth_description": "FilingWire delivers daily US new-business filings and sales-tax permits from 17 active official state open-data registries (Iowa has no synced rows yet). Records cover LLC, corporation, nonprofit and LP registrations, business licenses and NAICS-tagged sales-tax permits for B2B lead generation and CRM enrichment.\n\nPaid record fields:\n- State, filing kind, entity name, DBA, entity type and status\n- Filing date, first sales date, NAICS code and description\n- City, county, source agency and official source dataset URL\n- Entity ID, street address, postal code and registered agent\n\nPublic sample: 323 real business-entity rows from 16 states and 18 agencies in the 2026-12-24 sync (19,127 live filings). The sample omits direct identifiers and sole-proprietor rows under Datarade's sample policy.\n\nDelivery: daily 7:00 AM ET refresh; unlimited CSV, HMAC-signed JSON webhooks and REST API. Starter $99/month (one state), Pro $149/month (all states, 5 webhooks), Agency $249/month (API, 25 webhooks). Month-to-month, 1-click cancel, annual prepay gets 2 months free.\n\nOfficial sources include Texas Comptroller, Florida Sunbiz, New York and Colorado Secretaries of State, Pennsylvania Revenue and State, and city license portals in Los Angeles, San Francisco, Seattle, Chicago, New Orleans and Kansas City. Some public records can name sole proprietors or business addresses; buyers must follow TCPA, DNC and CAN-SPAM. No consumer credit data, SSNs or personal emails or phones.",
+    "primary_category": "Company Data",
+    "secondary_categories": ["B2B Leads Data", "Firmographic Data", "B2B Data", "Regulatory Company Data"],
+    "optimal_company_sizes": ["Small Business", "Medium-sized Business", "Enterprise"],
+    "use_cases": ["Lead Generation", "Sales Prospecting", "Prospecting", "CRM Data Enrichment", "Market Research"],
+    "geographic_coverage": ["United States of America"],
+    "temporal_coverage": "Live rows synced 2026-12-24 from 17 active state and municipal registries; live feed refreshes daily at 7:00 AM ET. The sample is a static 2026-12-24 snapshot of the keyless latest-rows samples per state.",
+    "data_volume": {
+      "sample_rows": 323,
+      "unique_sample_entities": 323,
+      "sample_states": 16,
+      "sample_agencies": 18,
+      "sample_source_datasets": 18,
+      "sample_filing_kinds": 3,
+      "live_total_filings_at_snapshot": 19127,
+      "live_last_7d_at_snapshot": 4480,
+      "states_configured": 18,
+      "states_active": 17
+    },
+    "data_quality": {
+      "source_fields": "Copied from the live FilingWire API /api/sample.csv; zero synthetic rows or values were added.",
+      "blank_policy": "Blank source fields stay blank; no values were imputed or estimated.",
+      "coverage": {
+        "dba_name": "67 of 323 rows (20.7%)",
+        "filing_date": "228 of 323 rows (70.6%)",
+        "first_sales_date": "10 of 323 rows (3.1%)",
+        "naics_code": "29 of 323 rows (9.0%)",
+        "naics_description": "119 of 323 rows (36.8%)",
+        "city": "323 of 323 rows (100.0%)",
+        "county": "111 of 323 rows (34.4%)",
+        "source_dataset": "323 of 323 rows (100.0%)"
+      },
+      "unique_entities": "323 of 323 rows unique by state, filing_kind, entity_name and source_dataset (0 duplicates)",
+      "personal_data": false,
+      "omitted_fields": {
+        "entity_id": "Official registry entity ID omitted from the public sample under Datarade's no-IDs sample rule; included in the paid feed.",
+        "street_address": "Street address omitted from the public sample under Datarade's no-addresses sample rule; included in the paid feed.",
+        "postal_code": "Postal code omitted with street_address from the public sample; included in the paid feed.",
+        "registered_agent": "Registered agent can be an individual name; omitted from the public sample and included in the paid feed."
+      },
+      "data_quirks": "New Jersey naics_description values are commodity-code descriptions published by NJSAVI rather than 6-digit NAICS titles. Texas county values can be numeric county codes. OH rows in the 2026-12-24 latest-rows sample are Cincinnati license-fee ledger entries without entity type or NAICS, so none appear in this business-entity sample. DE, MA, MO, NJ and TX permit rows often have blank filing_date because the source does not publish one.",
+      "source_note": "Official public-record sources include state Secretaries of State, state revenue/comptroller open-data portals and city business-license portals. Every sample row carries source_agency and source_dataset."
+    },
+    "data_attributes": [
+      {"name": "state", "json_type": "string", "csv_format": "2-letter uppercase state code", "nullable": false, "in_public_sample": true, "description": "Two-letter US state code of the filing registry."},
+      {"name": "filing_kind", "json_type": "string", "csv_format": "sos_entity | business_license | sales_tax_permit", "nullable": false, "in_public_sample": true, "description": "Registry record type: Secretary of State entity, state or municipal business license, or sales-tax permit."},
+      {"name": "entity_id", "json_type": "string", "csv_format": "registry identifier (paid feed only)", "nullable": false, "in_public_sample": false, "description": "Official registry entity or license identifier. Omitted from the public sample under Datarade's no-IDs sample rule; included in the paid feed."},
+      {"name": "entity_name", "json_type": "string", "csv_format": "plain", "nullable": false, "in_public_sample": true, "description": "Legal business entity name as published by the official registry."},
+      {"name": "dba_name", "json_type": "string|null", "csv_format": "plain or empty", "nullable": true, "in_public_sample": true, "description": "Trade or doing-business-as name when the source publishes one."},
+      {"name": "entity_type", "json_type": "string", "csv_format": "LLC | Corporation | Nonprofit | LP (sample); Sole Proprietorship | Other in paid feed", "nullable": false, "in_public_sample": true, "description": "Business entity type as normalized by FilingWire."},
+      {"name": "status", "json_type": "string", "csv_format": "Active | Inactive | Unknown", "nullable": false, "in_public_sample": true, "description": "Registration or license status as published by the source registry."},
+      {"name": "filing_date", "json_type": "string|null", "csv_format": "YYYY-MM-DD or empty", "nullable": true, "in_public_sample": true, "description": "Registry filing or registration date; blank when the source does not publish one."},
+      {"name": "first_sales_date", "json_type": "string|null", "csv_format": "YYYY-MM-DD or empty", "nullable": true, "in_public_sample": true, "description": "First sales or license date where the source publishes it (present on Texas sales-tax permit rows)."},
+      {"name": "naics_code", "json_type": "string|null", "csv_format": "2-6 digits or empty", "nullable": true, "in_public_sample": true, "description": "NAICS or source commodity code where published; blank otherwise."},
+      {"name": "naics_description", "json_type": "string|null", "csv_format": "plain or empty", "nullable": true, "in_public_sample": true, "description": "Industry or commodity description exactly as published by the source."},
+      {"name": "street_address", "json_type": "string|null", "csv_format": "plain or empty (paid feed only)", "nullable": true, "in_public_sample": false, "description": "Street address of the registered business location. Omitted from the public sample under Datarade's no-addresses sample rule; included in the paid feed."},
+      {"name": "city", "json_type": "string|null", "csv_format": "plain or empty", "nullable": true, "in_public_sample": true, "description": "City of the registered business location as published by the source."},
+      {"name": "postal_code", "json_type": "string|null", "csv_format": "plain or empty (paid feed only)", "nullable": true, "in_public_sample": false, "description": "Postal code of the registered business location. Omitted from the public sample with street_address; included in the paid feed."},
+      {"name": "county", "json_type": "string|null", "csv_format": "plain or empty", "nullable": true, "in_public_sample": true, "description": "County name or source county code where published; blank otherwise."},
+      {"name": "registered_agent", "json_type": "string|null", "csv_format": "plain or empty (paid feed only)", "nullable": true, "in_public_sample": false, "description": "Registered agent of record. Can be an individual name; omitted from the public sample and included in the paid feed."},
+      {"name": "source_agency", "json_type": "string", "csv_format": "plain", "nullable": false, "in_public_sample": true, "description": "Official state or municipal agency that publishes the source registry."},
+      {"name": "source_dataset", "json_type": "string", "csv_format": "URL", "nullable": false, "in_public_sample": true, "description": "Official government open-data dataset URL for the row."}
+    ],
+    "delivery_methods": ["Daily CSV download", "REST API", "HMAC-signed JSON webhooks"],
+    "formats": ["CSV", "JSON"],
+    "update_frequency": "Daily at 7:00 AM ET for the live feed; static 2026-12-24 snapshot for this sample",
+    "source": {
+      "name": "Official US state and municipal open-data business registries",
+      "upstream_url": "https://filings.listingrail.com/states",
+      "collection_method": "FilingWire daily ingest reads official open-data APIs and the Florida Sunbiz public SFTP drop, normalizes rows, strips personal contact fields, and rejects future filing dates.",
+      "official_source_note": "Official sources: Texas Comptroller of Public Accounts, Texas Comptroller / Secretary of State Open Data, Florida Division of Corporations (Sunbiz), New York Department of State, Colorado Secretary of State, Connecticut Secretary of the State, Oregon Secretary of State, Pennsylvania Department of Revenue and Department of State, Delaware Division of Revenue, New Jersey Department of the Treasury (NJSAVI), and city business-license portals in Los Angeles, San Francisco, Seattle, Chicago, New Orleans, Kansas City, Norfolk and Cambridge.",
+      "personal_data_note": "Some public records can relate to identifiable persons, for example business addresses or sole-proprietor names. The public sample excludes street addresses, postal codes, entity IDs, registered agent names and sole-proprietor/Other rows. The paid feed includes those public-record fields where the official registry publishes them. Buyers must comply with applicable law, including TCPA, DNC and CAN-SPAM, and the FilingWire Terms of Use.",
+      "attribution_disclaimer": "FilingWire is an independent open-data normalization service and is not affiliated with any US Secretary of State, State Comptroller, city licensing agency, Salesgenie, Data Axle or LeadsPlease.",
+      "upstream_terms_note": "Source records come from official government open-data publications (Socrata portals and the Florida Sunbiz public SFTP drop). Each source agency's open-data terms continue to apply; FilingWire republishes normalized public-record business filings only and excludes consumer PII, SSNs, personal emails and personal phone numbers."
+    },
+    "pricing": {
+      "currency": "USD",
+      "free_tier": "Free keyless 25-row CSV sample at https://filings.listingrail.com/api/sample.csv?state=TX (no card) and the public 323-row sample in this kit.",
+      "plans": [
+        {"name": "Starter", "monthly": "$99/month", "annual_prepaid": "$990/year (2 months free, saves $198)", "summary": "One state, daily CSV."},
+        {"name": "Pro", "monthly": "$149/month", "annual_prepaid": "$1,490/year (2 months free, saves $298)", "summary": "All configured states, daily CSV, up to 5 HMAC-signed webhooks."},
+        {"name": "Agency", "monthly": "$249/month", "annual_prepaid": "$2,490/year (2 months free, saves $498)", "summary": "All configured states, CSV, 25 webhooks, REST API."}
+      ],
+      "supported_models": ["Monthly subscription", "Annual prepaid subscription", "API key plans with free public sample"],
+      "unsupported_models": ["One-off purchase", "Usage-based per-record pricing"],
+      "pricing_url": "https://filings.listingrail.com/pricing",
+      "datarade_plan_note": "Listed on the Datarade Commission-only plan ($0/year + 30% commission, 3 listings, 1 sample per product); buyers contact the provider through Datarade."
+    },
+    "intended_use_cases": [
+      "New-business lead generation for insurance, merchant services, payroll and B2B services",
+      "Sales prospecting and territory research by state, county and NAICS code",
+      "CRM and Clay/HubSpot/n8n enrichment with newly registered entities",
+      "Market research on business formation and sales-tax permit activity"
+    ],
+    "forbidden_use_cases": [
+      "Re-identification of individuals",
+      "Discriminatory practices",
+      "Surveillance",
+      "Military operations",
+      "Re-sale of the Data as a standalone Product to third parties",
+      "Fraud",
+      "Illegal use",
+      "Sales to sanctioned countries",
+      "Platform policy violations",
+      "Consumer outreach that violates TCPA, DNC or CAN-SPAM"
+    ],
+    "license_terms": "Public-record B2B business filings compiled from official government open-data publications. Product terms: https://filings.listingrail.com/terms. Privacy policy: https://filings.listingrail.com/privacy. Upstream source agencies' open-data terms continue to apply. No consumer PII, SSNs, personal emails or personal phone numbers."
+  },
+  "sample": {
+    "snapshot_date": "2026-12-24",
+    "row_count": 323,
+    "csv_file": "filingwire-us-new-business-filings-sales-tax-permits-sample.csv",
+    "jsonl_file": "filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
+    "csv_bytes": 74549,
+    "jsonl_bytes": 155122,
+    "csv_sha256": "6329d8f74deeb013903e393113e74746b95293bfbc77b8bf94202297f91a420b",
+    "jsonl_sha256": "fac5b9a2e81919f00bfb82f7c9102f1cdb6544c8b1af0f5be6343155edec82d3",
+    "preview_rows_limit": 10,
+    "contains_personal_data": false,
+    "datarade_upload_fit": "CSV is 74,549 bytes under the 10 MB CSV limit; JSONL is 155,122 bytes under the 1 MB JSON limit; the CSV header has 14 unique names with no empty cells and no line breaks; rows are sorted newest filing date first so the first 10 preview rows show current multi-state activity.",
+    "public_mirror": {
+      "repo_url": "https://github.com/benthepythondev00/filingwire-new-business-filings-sample",
+      "readme_url": "https://github.com/benthepythondev00/filingwire-new-business-filings-sample/blob/main/README.md",
+      "csv_url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.csv",
+      "jsonl_url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
+      "metadata_card_url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/metadata-card.json",
+      "schema_url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/schema.json",
+      "provenance_url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/provenance.json",
+      "verified_at": "2026-12-24 (HTTP 200 checked; see live-run.json)"
+    }
+  },
+  "live_feed": {
+    "website_url": "https://filings.listingrail.com/",
+    "sample_csv_url": "https://filings.listingrail.com/api/sample.csv?state=TX",
+    "api_url": "https://filings.listingrail.com/api/v1/filings",
+    "docs_url": "https://filings.listingrail.com/docs",
+    "pricing_url": "https://filings.listingrail.com/pricing",
+    "openapi_url": "https://filings.listingrail.com/openapi.json",
+    "llms_txt_url": "https://filings.listingrail.com/llms.txt",
+    "states_url": "https://filings.listingrail.com/states",
+    "new_business_leads_hub_url": "https://filings.listingrail.com/new-business-leads",
+    "free_tier": "Keyless 25-row CSV sample at /api/sample.csv; public source schema at https://github.com/benthepythondev00/filingwire-open-schema",
+    "paid_tier": "Starter $99/month, Pro $149/month, Agency $249/month; annual prepay gets 2 months free; month-to-month with 1-click cancel"
+  },
+  "provenance": {
+    "generated_at": "2026-12-24T14:38:05+00:00",
+    "source_api": "https://filings.listingrail.com/api/sample.csv",
+    "row_count": 323,
+    "raw_rows_fetched": 475,
+    "excluded_rows": 152,
+    "excluded_sample_fields": ["entity_id", "street_address", "postal_code", "registered_agent"]
+  }
+}

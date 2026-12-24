@@ -1,0 +1,457 @@
+{
+  "generated_at": "2026-12-24T17:19:41+00:00",
+  "product": "FilingWire",
+  "website": "https://filings.listingrail.com/",
+  "destination": "Datarade",
+  "snapshot_date": "2026-12-24",
+  "sample": {
+    "row_count": 323,
+    "raw_rows_fetched": 475,
+    "excluded_rows": 152,
+    "unique_states": 16,
+    "unique_agencies": 18,
+    "unique_source_datasets": 18,
+    "csv_bytes": 74549,
+    "csv_sha256": "2183a144e3304dea729371036eec123b3631d150ad2658f180b354ebe0959efb",
+    "jsonl_bytes": 155122,
+    "jsonl_sha256": "0b68de09b21fd4b100fdd892fb452dc1e34792ef14527e8c8e0571f583235e45",
+    "csv_sha256_matches": true,
+    "jsonl_sha256_matches": true
+  },
+  "health_at_snapshot": {
+    "ok": true,
+    "service": "FilingWire",
+    "version": "1.0.0",
+    "states_configured": 18,
+    "states_with_data": 17,
+    "total_filings": 19127,
+    "last_7d": 4480,
+    "latest_sync_at": "2026-12-24T11:01:13Z"
+  },
+  "provider_account": {
+    "exists": false,
+    "credential_or_session_found": false,
+    "application_submitted": false,
+    "note": "No Datarade credential in credentials.md, /home/paseo/.secrets, engine .env names or saved browser sessions; the job brief bars signup."
+  },
+  "existing_listing_check": {
+    "filingwire_profile": 404,
+    "listingrail_profile": 404,
+    "search_pages_note": "Datarade search result pages return Cloudflare HTTP 403/400 from this VPS and through the proxy; duplicate check relies on provider profile 404s and category page inspection."
+  },
+  "probes": [
+    {
+      "label": "health",
+      "url": "https://filings.listingrail.com/health",
+      "status": 200,
+      "bytes": 189,
+      "note": "Live stats snapshot"
+    },
+    {
+      "label": "home",
+      "url": "https://filings.listingrail.com/",
+      "status": 200,
+      "bytes": 34759,
+      "note": "Live product page"
+    },
+    {
+      "label": "states",
+      "url": "https://filings.listingrail.com/states",
+      "status": 200,
+      "bytes": 44163,
+      "note": "Registry coverage page"
+    },
+    {
+      "label": "directory",
+      "url": "https://filings.listingrail.com/directory",
+      "status": 200,
+      "bytes": 48377,
+      "note": "Sample directory"
+    },
+    {
+      "label": "pricing",
+      "url": "https://filings.listingrail.com/pricing",
+      "status": 200,
+      "bytes": 26768,
+      "note": "Starter/Pro/Agency plans"
+    },
+    {
+      "label": "docs",
+      "url": "https://filings.listingrail.com/docs",
+      "status": 200,
+      "bytes": 23685,
+      "note": "Developer docs and webhook contract"
+    },
+    {
+      "label": "terms",
+      "url": "https://filings.listingrail.com/terms",
+      "status": 200,
+      "bytes": 21581,
+      "note": "Terms of use"
+    },
+    {
+      "label": "privacy",
+      "url": "https://filings.listingrail.com/privacy",
+      "status": 200,
+      "bytes": 21719,
+      "note": "Privacy policy"
+    },
+    {
+      "label": "openapi",
+      "url": "https://filings.listingrail.com/openapi.json",
+      "status": 200,
+      "bytes": 9873,
+      "note": "OpenAPI 3.1 document"
+    },
+    {
+      "label": "llms",
+      "url": "https://filings.listingrail.com/llms.txt",
+      "status": 200,
+      "bytes": 2789,
+      "note": "LLM discovery file"
+    },
+    {
+      "label": "sample_tx",
+      "url": "https://filings.listingrail.com/api/sample.csv?state=TX",
+      "status": 200,
+      "bytes": 6733,
+      "note": "Keyless 25-row sample CSV"
+    },
+    {
+      "label": "api_no_key",
+      "url": "https://filings.listingrail.com/api/v1/filings",
+      "status": 401,
+      "bytes": 0,
+      "note": "Expected HTTP 401 without an Agency Bearer key"
+    },
+    {
+      "label": "new_business_leads",
+      "url": "https://filings.listingrail.com/new-business-leads",
+      "status": 200,
+      "bytes": 46763,
+      "note": "Buyer hub"
+    },
+    {
+      "label": "provider_terms",
+      "url": "https://listingrail.com/terms/",
+      "status": 200,
+      "bytes": 9111,
+      "note": ""
+    },
+    {
+      "label": "provider_privacy",
+      "url": "https://listingrail.com/privacy/",
+      "status": 200,
+      "bytes": 15612,
+      "note": ""
+    },
+    {
+      "label": "open_schema_repo",
+      "url": "https://github.com/benthepythondev00/filingwire-open-schema",
+      "status": 200,
+      "bytes": 240061,
+      "note": ""
+    },
+    {
+      "label": "apply",
+      "url": "https://providers.datarade.ai/apply",
+      "status": 200,
+      "bytes": 292589,
+      "note": "Plan table and provider FAQ"
+    },
+    {
+      "label": "how_to_apply",
+      "url": "https://provider-help.datarade.ai/how-to-apply-to-become-a-data-provider-on-datarade",
+      "status": 200,
+      "bytes": 109116,
+      "note": "Provider eligibility and application steps"
+    },
+    {
+      "label": "data_compliance",
+      "url": "https://provider-help.datarade.ai/data-compliance",
+      "status": 200,
+      "bytes": 105736,
+      "note": "PII rules and official government records FAQ"
+    },
+    {
+      "label": "samples_explained",
+      "url": "https://provider-help.datarade.ai/samples-explained",
+      "status": 200,
+      "bytes": 110865,
+      "note": "Sample PII and size rules"
+    },
+    {
+      "label": "upload_samples",
+      "url": "https://provider-help.datarade.ai/upload-compelling-samples",
+      "status": 200,
+      "bytes": 112248,
+      "note": "CSV/JSON/PDF upload steps"
+    },
+    {
+      "label": "products_explained",
+      "url": "https://provider-help.datarade.ai/products-explained",
+      "status": 200,
+      "bytes": 106371,
+      "note": "Listing fields and description lengths"
+    },
+    {
+      "label": "create_first",
+      "url": "https://provider-help.datarade.ai/create-your-first-data-product",
+      "status": 200,
+      "bytes": 115384,
+      "note": "Mandatory listing sections"
+    },
+    {
+      "label": "optimization",
+      "url": "https://provider-help.datarade.ai/product-optimization-guidelines",
+      "status": 200,
+      "bytes": 116865,
+      "note": "Title/description optimization guidance"
+    },
+    {
+      "label": "selling",
+      "url": "https://provider-help.datarade.ai/selling-your-data-on-datarade",
+      "status": 200,
+      "bytes": 107634,
+      "note": "Commission and buyer flow"
+    },
+    {
+      "label": "restricted",
+      "url": "https://provider-help.datarade.ai/restricted-products",
+      "status": 200,
+      "bytes": 106021,
+      "note": "Restricted data categories"
+    },
+    {
+      "label": "publishing_policies",
+      "url": "https://datarade-ai.translate.goog/company/publishing-policies?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 54917,
+      "note": "Publishing Policies via translate proxy"
+    },
+    {
+      "label": "terms_of_service",
+      "url": "https://datarade-ai.translate.goog/company/terms-of-service?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 91089,
+      "note": "Terms of Service via translate proxy"
+    },
+    {
+      "label": "category_company",
+      "url": "https://datarade-ai.translate.goog/data-categories/company-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 497203,
+      "note": "Company Data category via translate proxy"
+    },
+    {
+      "label": "category_b2b_leads",
+      "url": "https://datarade-ai.translate.goog/data-categories/b2b-leads-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 422819,
+      "note": "B2B Leads Data category via translate proxy"
+    },
+    {
+      "label": "category_firmographic",
+      "url": "https://datarade-ai.translate.goog/data-categories/firmographic-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 450459,
+      "note": "Firmographic Data category via translate proxy"
+    },
+    {
+      "label": "category_b2b",
+      "url": "https://datarade-ai.translate.goog/data-categories/b2b-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 449092,
+      "note": "B2B Data category via translate proxy"
+    },
+    {
+      "label": "category_regulatory",
+      "url": "https://datarade-ai.translate.goog/data-categories/regulatory-company-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 419970,
+      "note": "Regulatory Company Data category via translate proxy"
+    },
+    {
+      "label": "rival_salutary_leads",
+      "url": "https://datarade-ai.translate.goog/data-products/salutary-data-b2b-leads-data-tailored-to-your-exact-specifi-salutary-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 463244,
+      "note": "Datarade rival listing via translate proxy"
+    },
+    {
+      "label": "rival_compcurve",
+      "url": "https://datarade-ai.translate.goog/data-products/b2b-leads-data-aged-b2b-leads-25m-us-business-buying-sig-compcurve?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 397178,
+      "note": "Datarade rival listing via translate proxy"
+    },
+    {
+      "label": "rival_coresignal",
+      "url": "https://datarade-ai.translate.goog/data-products/coresignal-b2b-data-employee-data-global-687m-record-coresignal?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 542341,
+      "note": "Datarade rival listing via translate proxy"
+    },
+    {
+      "label": "rival_salutary_company",
+      "url": "https://datarade-ai.translate.goog/data-products/salutary-data-company-data-4m-total-companies-company-salutary-data?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 412311,
+      "note": "Datarade rival listing via translate proxy"
+    },
+    {
+      "label": "rival_hithorizons",
+      "url": "https://datarade-ai.translate.goog/data-products/usa-company-data-70m-companies-50-states-300-data-poi-hithorizons?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 200,
+      "bytes": 343147,
+      "note": "Datarade rival listing via translate proxy"
+    },
+    {
+      "label": "profile_filingwire",
+      "url": "https://datarade-ai.translate.goog/data-providers/filingwire/profile?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 404,
+      "bytes": 0,
+      "note": "Expected 404: no FilingWire provider profile"
+    },
+    {
+      "label": "profile_listingrail",
+      "url": "https://datarade-ai.translate.goog/data-providers/listingrail/profile?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=en",
+      "status": 404,
+      "bytes": 0,
+      "note": "Expected 404: no Listingrail provider profile"
+    },
+    {
+      "label": "direct_publishing_policies",
+      "url": "https://datarade.ai/company/publishing-policies",
+      "status": 403,
+      "bytes": 0,
+      "note": "Direct request from this VPS; Cloudflare 403 expected"
+    },
+    {
+      "label": "direct_profile_filingwire",
+      "url": "https://datarade.ai/data-providers/filingwire/profile",
+      "status": 403,
+      "bytes": 0,
+      "note": "Direct request from this VPS; Cloudflare 403 expected"
+    },
+    {
+      "label": "direct_profile_listingrail",
+      "url": "https://datarade.ai/data-providers/listingrail/profile",
+      "status": 403,
+      "bytes": 0,
+      "note": "Direct request from this VPS; Cloudflare 403 expected"
+    },
+    {
+      "label": "reachkit_data_axle",
+      "url": "https://reachkit.ai/directory/tools/data-axle",
+      "status": 200,
+      "bytes": 55908,
+      "note": ""
+    },
+    {
+      "label": "leadsplease_business",
+      "url": "https://www.leadsplease.com/mailing-lists/business",
+      "status": 200,
+      "bytes": 123424,
+      "note": ""
+    },
+    {
+      "label": "coresignal_pricing",
+      "url": "https://coresignal.com/pricing/",
+      "status": 200,
+      "bytes": 350913,
+      "note": ""
+    },
+    {
+      "label": "compcurve_home",
+      "url": "https://compcurve.com/",
+      "status": 200,
+      "bytes": 153770,
+      "note": ""
+    },
+    {
+      "label": "salutary_home",
+      "url": "https://salutarydata.com/",
+      "status": 200,
+      "bytes": 179061,
+      "note": ""
+    },
+    {
+      "label": "hithorizons_home",
+      "url": "https://www.hithorizons.com/",
+      "status": 200,
+      "bytes": 43702,
+      "note": ""
+    },
+    {
+      "label": "mirror:filingwire-us-new-business-filings-sales-tax-permits-sample.csv",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.csv",
+      "status": 200,
+      "bytes": 74549,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
+      "status": 200,
+      "bytes": 155122,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:schema.json",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/schema.json",
+      "status": 200,
+      "bytes": 3685,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:metadata-card.json",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/metadata-card.json",
+      "status": 200,
+      "bytes": 18457,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:README.md",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/README.md",
+      "status": 200,
+      "bytes": 9221,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:provenance.json",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/provenance.json",
+      "status": 200,
+      "bytes": 5496,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "mirror:dataset.jsonld",
+      "url": "https://raw.githubusercontent.com/benthepythondev00/filingwire-new-business-filings-sample/main/dataset.jsonld",
+      "status": 200,
+      "bytes": 4941,
+      "note": "Public GitHub dataset mirror file"
+    },
+    {
+      "label": "source_tx_permits",
+      "url": "https://data.texas.gov/dataset/Active-Sales-Tax-Permit-Holders/jrea-zgmq",
+      "status": 200,
+      "bytes": 595353,
+      "note": "Official source dataset spot check"
+    },
+    {
+      "label": "source_ny_dos",
+      "url": "https://data.ny.gov/Economic-Development/Active-Corporations-Beginning-1800/n9v6-gdp6",
+      "status": 200,
+      "bytes": 621823,
+      "note": "Official source dataset spot check"
+    },
+    {
+      "label": "source_fl_sunbiz",
+      "url": "https://dos.fl.gov/sunbiz/other-services/data-downloads/",
+      "status": 403,
+      "bytes": 0,
+      "note": "Official source dataset spot check"
+    }
+  ]
+}

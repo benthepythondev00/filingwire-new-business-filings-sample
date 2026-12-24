@@ -1,6 +1,6 @@
 {
   "metadata_card_version": "1.0",
-  "generated_at": "2026-12-24T14:38:05+00:00",
+  "generated_at": "2026-12-24T17:18:42+00:00",
   "destination": "Datarade (https://datarade.ai/)",
   "provider": {
     "brand": "FilingWire",
@@ -135,11 +135,11 @@
     "jsonl_file": "filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl",
     "csv_bytes": 74549,
     "jsonl_bytes": 155122,
-    "csv_sha256": "6329d8f74deeb013903e393113e74746b95293bfbc77b8bf94202297f91a420b",
-    "jsonl_sha256": "fac5b9a2e81919f00bfb82f7c9102f1cdb6544c8b1af0f5be6343155edec82d3",
+    "csv_sha256": "2183a144e3304dea729371036eec123b3631d150ad2658f180b354ebe0959efb",
+    "jsonl_sha256": "0b68de09b21fd4b100fdd892fb452dc1e34792ef14527e8c8e0571f583235e45",
     "preview_rows_limit": 10,
     "contains_personal_data": false,
-    "datarade_upload_fit": "CSV is 74,549 bytes under the 10 MB CSV limit; JSONL is 155,122 bytes under the 1 MB JSON limit; the CSV header has 14 unique names with no empty cells and no line breaks; rows are sorted newest filing date first so the first 10 preview rows show current multi-state activity.",
+    "datarade_upload_fit": "CSV is 74,549 bytes under the 10 MB CSV limit; JSONL is 155,122 bytes under the 1 MB JSON limit; the CSV header has 14 unique names with no empty cells and no line breaks; rows are interleaved across states with each state's newest filing date first, so the first 10 preview rows show 10 states.",
     "public_mirror": {
       "repo_url": "https://github.com/benthepythondev00/filingwire-new-business-filings-sample",
       "readme_url": "https://github.com/benthepythondev00/filingwire-new-business-filings-sample/blob/main/README.md",
@@ -165,7 +165,7 @@
     "paid_tier": "Starter $99/month, Pro $149/month, Agency $249/month; annual prepay gets 2 months free; month-to-month with 1-click cancel"
   },
   "provenance": {
-    "generated_at": "2026-12-24T14:38:05+00:00",
+    "generated_at": "2026-12-24T17:18:42+00:00",
     "source_api": "https://filings.listingrail.com/api/sample.csv",
     "row_count": 323,
     "raw_rows_fetched": 475,

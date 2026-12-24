@@ -1,6 +1,6 @@
 {
   "dataset": "FilingWire US New-Business Filings & Sales-Tax Permits Sample",
-  "generated_at": "2026-12-24T14:38:05+00:00",
+  "generated_at": "2026-12-24T17:18:42+00:00",
   "source_api": "https://filings.listingrail.com/api/sample.csv",
   "source_health": {
     "ok": true,
@@ -224,11 +224,11 @@
   "files": {
     "filingwire-us-new-business-filings-sales-tax-permits-sample.csv": {
       "bytes": 74549,
-      "sha256": "6329d8f74deeb013903e393113e74746b95293bfbc77b8bf94202297f91a420b"
+      "sha256": "2183a144e3304dea729371036eec123b3631d150ad2658f180b354ebe0959efb"
     },
     "filingwire-us-new-business-filings-sales-tax-permits-sample.jsonl": {
       "bytes": 155122,
-      "sha256": "fac5b9a2e81919f00bfb82f7c9102f1cdb6544c8b1af0f5be6343155edec82d3"
+      "sha256": "0b68de09b21fd4b100fdd892fb452dc1e34792ef14527e8c8e0571f583235e45"
     }
   }
 }

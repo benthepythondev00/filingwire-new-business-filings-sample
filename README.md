@@ -44,7 +44,7 @@ The public Datarade sample keeps only registered business entities (LLC, Corpora
 
 The paid feed includes those four attributes. The public sample exists to show structure, coverage and field completeness without exposing personal data, in line with Datarade's Samples Explained and Data Compliance rules.
 
-Rows are sorted by newest `filing_date` first, with rows without a date last, so the first 10 preview rows show current multi-state filings.
+Rows are interleaved across states with each state's newest `filing_date` first and undated rows last, so the first 10 preview rows show 10 states and current multi-state filings.
 
 ## Schema
 
@@ -93,6 +93,6 @@ CSV uses the header below. JSONL uses one object per line with the same keys; em
 
 - CSV is 74,549 bytes, under the 10 MB CSV limit. JSONL is 155,122 bytes, under the 1 MB JSON limit.
 - CSV header has 14 unique names, no empty header cells and no line breaks. The first row is the header.
-- Datarade previews the first 10 CSV rows. Rows are sorted by newest filing date so the preview shows recent multi-state filings.
+- Datarade previews the first 10 CSV rows. Rows are interleaved across 10 states with each state's newest filing first so the preview shows recent multi-state filings.
 - The sample file names include the product name (`US New-Business Filings & Sales-Tax Permits`) plus the FilingWire brand.
 - Commission-only plan allows 1 sample per product. Upload the CSV as the one sample; the JSONL carries the same rows.
